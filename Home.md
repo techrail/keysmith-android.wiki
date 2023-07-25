@@ -1,1 +1,1 @@
-Welcome to the keysmith-android wiki!
+Welcome to the Wiki of the **Keysmith Android** project. We have listed the [Goals of this project](https://github.com/techrail/keysmith-android/wiki/Goal-of-the-Project) in the corresponding Android app's repository's Wiki.
